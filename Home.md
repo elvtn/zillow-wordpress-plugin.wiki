@@ -4,4 +4,4 @@ WordPress plugin for embedding Zillow data in your site. All of these tools requ
 
 ## Features
 
-* Reviews Widget
+* [Reviews Widget](https://github.com/elvtn/zillow-wordpress-plugin/wiki/Reviews-Widget)
