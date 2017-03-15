@@ -1,6 +1,6 @@
 Zillow WordPress Plugin
 
-WordPress plugin for embedding Zillow data in your site.
+WordPress plugin for embedding Zillow data in your site. All of these tools require you to have a Zillow Web Services ID (ZWS ID), which you can get [https://www.zillow.com/webservice/Registration.htm](here).
 
 ## Features
 
