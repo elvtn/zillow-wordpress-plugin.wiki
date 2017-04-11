@@ -1,6 +1,6 @@
 Widget for embedding Zillow Reviews for a Zillow user. Let's you specify the user's screenname and number of reviews to include.
 
-![](https://gct9k4x4m5db48zh-zippykid.netdna-ssl.com/wp-content/uploads/2017/03/zillow-wordpress-plugin-widget-414x507.jpg)
+![](https://raw.githubusercontent.com/wiki/elvtn/zillow-wordpress-plugin/images/zillow-reviews-wordpress-widget.jpg)
 
 ## Customizing The Widget
 
